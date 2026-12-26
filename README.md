@@ -1,5 +1,7 @@
 # FilingPulse MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-neuramance-filingpulse-mcp-12aaa6e1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-neuramance-filingpulse-mcp-12aaa6e1)
+
 Brier-calibrated, anti-chase gated US equity and ETF swing signals synthesized strictly from public-domain sources (SEC EDGAR 8-K filings, FINRA daily short volume, FRED macro indicators, and CFTC positioning) — delivered over **Streamable HTTP MCP** and **REST**.
 
 - **Hosted MCP Endpoint:** `https://filingpulse.neuramance.com/mcp`
