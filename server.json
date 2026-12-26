@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.neuramance.filingpulse/signals",
+  "title": "FilingPulse — Calibrated SEC 8-K, FINRA & Macro Swing Signals",
+  "description": "Brier-calibrated, anti-chase gated US equity & ETF swing signals from public-domain SEC EDGAR 8-K, FINRA short volume, FRED, and CFTC data.",
+  "version": "0.2.0",
+  "websiteUrl": "https://filingpulse.neuramance.com/",
+  "repository": {
+    "url": "https://github.com/neuramance/filingpulse-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://filingpulse.neuramance.com/mcp"
+    }
+  ]
+}
